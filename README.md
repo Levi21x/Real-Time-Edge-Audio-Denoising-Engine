@@ -733,7 +733,7 @@ Just include a copy of the license and authors' names.
 
 ## 👥 Authors & Acknowledgments
 
-- **Harsh** — Project creator, ML training, C++ engine, GUI
+- **Kavati HarshaVardhan** — Project creator, ML training, C++ engine, GUI
 - **PyTorch Team** — Deep learning framework
 - **ONNX & ONNX Runtime** — Model standard & runtime
 - **PortAudio Community** — Cross-platform audio I/O
