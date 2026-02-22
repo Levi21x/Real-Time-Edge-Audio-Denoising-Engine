@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/schema.json",
+  "build": {
+    "beforeDevCommand":   "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devPath":            "http://localhost:5173",
+    "distDir":            "../dist",
+    "withGlobalTauri":    true
+  },
+  "package": {
+    "productName": "AI Denoiser",
+    "version":     "1.0.0"
+  },
+  "tauri": {
+    "allowlist": {
+      "all":       false,
+      "window": {
+        "all":      false,
+        "close":    true,
+        "hide":     true,
+        "show":     true,
+        "minimize": true,
+        "maximize": false
+      },
+      "shell": {
+        "all":  false,
+        "open": false
+      }
+    },
+    "bundle": {
+      "active":      true,
+      "targets":     "all",
+      "identifier":  "com.aidenoiser.app",
+      "icon": [
+        "icons/32x32.png",
+        "icons/128x128.png",
+        "icons/128x128@2x.png",
+        "icons/icon.icns",
+        "icons/icon.ico"
+      ],
+      "resources": [
+        "resources/backend/**",
+        "resources/model/denoiser.onnx"
+      ],
+      "externalBin":   [],
+      "copyright":     "",
+      "category":      "Utility",
+      "shortDescription": "Real-Time AI Audio Denoiser",
+      "longDescription":  "Suppresses background noise from your microphone in real time using a GRU neural network.",
+      "windows": {
+        "certificateThumbprint": null,
+        "digestAlgorithm":       "sha256",
+        "timestampUrl":          ""
+      },
+      "macOS": {
+        "entitlements": null,
+        "exceptionDomain": "",
+        "frameworks": [],
+        "providerShortName": null,
+        "signingIdentity": null
+      }
+    },
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' ws://localhost:8765; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'"
+    },
+    "systemTray": {
+      "iconPath":       "icons/icon.png",
+      "iconAsTemplate": true,
+      "menuOnLeftClick": false
+    },
+    "updater": {
+      "active": false
+    },
+    "windows": [
+      {
+        "label":            "main",
+        "title":            "AI Denoiser",
+        "width":            340,
+        "height":           520,
+        "minWidth":         300,
+        "minHeight":        460,
+        "resizable":        true,
+        "fullscreen":       false,
+        "decorations":      false,
+        "transparent":      true,
+        "alwaysOnTop":      true,
+        "skipTaskbar":      true,
+        "visible":          false,
+        "center":           false,
+        "x":                null,
+        "y":                null,
+        "focus":            false,
+        "fileDropEnabled":  false
+      }
+    ]
+  }
+}

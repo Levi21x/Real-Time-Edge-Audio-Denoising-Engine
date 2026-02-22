@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# C++
+audio_engine/build/
+*.o
+*.obj
+*.lib
+*.a
+*.so
+*.dll
+*.exe
+*.pdb
+
+# ONNX / Model artefacts
+model/checkpoints/*.pt
+model/checkpoints/*.onnx
+model/checkpoints/loss_history.npy
+
+# Dataset (large — don't commit)
+data_pipeline/ms_snsd/
+data_pipeline/mixed/
+data_pipeline/dataset.npz
+cleaned.wav
+Dataset/
+
+# Large external C++ dependencies (downloaded at build time)
+audio_engine/onnxruntime-win-x64-*/
+audio_engine/portaudio*/
+audio_engine/portaudio-stable*/
+audio_engine/_deps/
+audio_engine/third_party/onnxruntime.zip
+audio_engine/third_party/portaudio.tgz
+audio_engine/third_party/onnxruntime-win-x64-*/lib/*.dll
+audio_engine/third_party/onnxruntime-win-x64-*/lib/*.pdb
+
+# Debug symbols and large binary artifacts
+*.pdb
+*.rlib
+*.rmeta
+dep-graph.bin
+
+# Node / npm
+gui/node_modules/
+gui/dist/
+
+# Rust / Tauri
+gui/src-tauri/target/
+gui/src-tauri/resources/backend/
+
+# PyInstaller
+dist/
+*.spec.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

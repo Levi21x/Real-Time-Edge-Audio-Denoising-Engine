@@ -1,0 +1,9 @@
+C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/CMakeFiles/portaudio.dir
+C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/CMakeFiles/portaudio_static.dir
+C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/CMakeFiles/uninstall.dir
+C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/CMakeFiles/edit_cache.dir
+C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/CMakeFiles/rebuild_cache.dir
+C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/CMakeFiles/list_install_components.dir
+C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/CMakeFiles/install.dir
+C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/CMakeFiles/install/local.dir
+C:/Users/harsh/OneDrive/Desktop/Real-Time Edge Audio Denoising Engine/audio_engine/third_party/portaudio/build_win/CMakeFiles/install/strip.dir
